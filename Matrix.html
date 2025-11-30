@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Matrix calculator</title>
+<style>
+  body { font-family: Arial, sans-serif; text-align: center; }
+  input { width: 50px; margin: 2px; }
+  table { margin: 10px auto; border-collapse: collapse; }
+  td { padding: 5px; border: 1px solid #000; }
+  button { margin: 5px; padding: 5px 10px; }
+</style>
+</head>
+<body>
+<h1>Matrix calculator</h1>
+
+<p>Enter the dimensions of the matrix:</p>
+<label>صفوف: <input type="number" id="rows" value="3"></label>
+<label>أعمدة: <input type="number" id="cols" value="3"></label>
+<button onclick="createMatrix()">Create the matrix</button>
+
+<div id="matrixContainer"></div>
+
+<button onclick="gaussElimination()">Solve with Gaussian</button>
+<button onclick="gaussJordan()">Solution by Gauss-Jordan</button>
+
+<h2>Result:</h2>
+<div id="result"></div>
+
+<script src="matrix.js"></script>
+</body>
+</html>
